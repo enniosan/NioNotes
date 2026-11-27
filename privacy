@@ -1,0 +1,27 @@
+Privacy Policy — NioNotes (English)
+Last updated: November 27, 2026
+
+NioNotes is a note-taking application designed to work entirely offline on your device. Your privacy is a top priority: the app does not collect, transmit, or share any personal data with external servers or third parties.
+
+1. Data Stored on Your Device
+All content created in NioNotes — including project folders, text notes, lists, checklists, timelines, GPS coordinates, photos, videos, and app settings — is stored exclusively locally on your device's internal or external storage. The developer has no access to your data.
+
+2. Permissions Used
+NioNotes requests the following permissions only when you actively use the corresponding feature:
+
+Camera (CAMERA): used solely to capture photos or record videos to attach to your notes. Files are saved locally on your device.
+Microphone (RECORD_AUDIO): used solely for voice dictation (Speech-to-Text) powered by your device's system speech recognition service.
+Location (ACCESS_FINE_LOCATION / ACCESS_COARSE_LOCATION): used solely when you manually tap the button to save your current GPS coordinates into a note. Location is never tracked in the background or sent to third parties.
+
+3. Export, Backup, and Sharing
+Export features (.md, .txt, .json, .zip archives) and sharing actions are performed only upon your explicit request. Once you share a file through another app, that app's privacy policy applies.
+
+4. Third-Party Services & Advertising
+NioNotes contains no advertisements, uses no analytics or tracking SDKs, and does not connect to third-party cloud services.
+
+5. Data Control & Deletion
+You can delete individual notes, attachments, or uninstall the app at any time directly from your device.
+
+6. Contact
+If you have any questions about this Privacy Policy, please contact:
+[Ennio Sacchetti] — [enniosan@gmail.com]
